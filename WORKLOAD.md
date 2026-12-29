@@ -101,3 +101,83 @@ represent maximum database capacity.
 Raw measurements are saved in the results directory.
 These results do not establish performance for 100 users,
 a ten-year archive or concurrent ingestion.
+
+## Ten-year archive preparation and verification
+
+A separate database, air_quality_scale, was copied from the original
+database and extended to cover March 2013–February 2023.
+
+The archive contained 1,051,776 observations:
+420,768 original observations and 631,008 synthetic observations.
+
+Synthetic records repeat the original measurements and missing values
+every 1461 days, using later timestamps. They are engineering test data,
+not additional real observations or forecasts.
+
+The extension was loaded directly through SQL to prepare the archive.
+This preparation was separate from the Kafka ingestion test.
+
+All 631,008 synthetic records matched their original measurement fields.
+Independent source-based calculations also matched all 1,440 rows in
+the ten-year monthly report.
+
+## Larger-archive and concurrent-ingestion results
+
+The following means combine successful measured requests across all
+three repetitions. Each report had an equal share of requests.
+
+| Workload | Users | Mean response time |
+|---|---:|---:|
+| Original reporting windows within the ten-year archive | 1 | 0.1642 seconds |
+| Original reporting windows within the ten-year archive | 20 | 0.1863 seconds |
+| Workload including the full ten-year monthly report | 1 | 0.3183 seconds |
+| Workload including the full ten-year monthly report | 20 | 0.4459 seconds |
+| Same archive-wide workload during Kafka ingestion | 20 | 0.4887 seconds |
+
+All measured requests completed without errors or timeouts.
+
+During concurrent ingestion, the highest per-repetition p95 response
+times were 2.188 seconds for the ten-year monthly report,
+0.982 seconds for quarterly comparisons, 0.012 seconds for hourly
+investigation and 0.871 seconds for data-quality reports.
+All met the provisional five-second target.
+
+The producer delivered 720 new observations with a one-second pause
+between acknowledged sends. This represents an accelerated feed,
+approximately 300 times the average rate of 12 hourly stations.
+
+Database checks showed growth from zero to 393 new observations
+between the pre-test and post-read checks. Producer and consumer logs
+recorded ongoing ingestion during the read tests.
+
+After delivery finished, all 720 observations were stored and Kafka
+lag was zero. CSV comparisons confirmed their expected timestamps
+and all 12 measurement fields, including missing values.
+
+The final scale database contained 1,052,496 observations.
+The historical report windows did not include the newly appended dates.
+
+## Projection for 100 users
+
+The projection assumes the same equal report mix, one outstanding
+request per user and five seconds of reading time between requests.
+
+Estimated request demand = users / (reading time + mean response time).
+
+If the measured mean response of 0.4887 seconds remained unchanged:
+
+100 / (5 + 0.4887) = approximately 18.22 queries per second.
+
+This is conditional demand extrapolation, not a measured capacity
+or response-time guarantee. Higher contention could increase response
+times, and the five-second pauses would then reduce request frequency.
+
+The tests demonstrated the defined workload at 20 users. They did not
+establish maximum throughput or verify the five-second target at
+100 users. Repeated query windows and warmed caches also limit
+generalisation to other access patterns.
+
+For a future 100-user application, connection pooling could limit
+database sessions while serving more application users. The current
+100-connection setting must also accommodate ingestion and administration;
+it should not be treated as capacity for 100 dedicated analyst sessions.

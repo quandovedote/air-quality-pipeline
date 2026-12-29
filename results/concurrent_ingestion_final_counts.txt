@@ -1,5 +1,4 @@
- total_observations | new_observations 
+ total_observations | new_observations
 --------------------+------------------
             1052496 |              720
 (1 row)
-
