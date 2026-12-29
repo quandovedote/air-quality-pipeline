@@ -1,0 +1,84 @@
+{
+  "started_utc": "2026-12-29T09:57:22.218931+00:00",
+  "settings": {
+    "users": 1,
+    "cycles": 1,
+    "repeats": 1,
+    "think_seconds": 5,
+    "label": "smoke"
+  },
+  "repeat": 1,
+  "observations": 420768,
+  "database_version": "PostgreSQL 18.6 (Debian 18.6-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "psycopg_version": "3.2.10",
+  "measurement_seconds": 15.85867379399997,
+  "successful_queries_per_second": 0.2522279007664169,
+  "summary": {
+    "007_monthly_comparison.sql": {
+      "successful_queries": 1,
+      "errors": 0,
+      "timeouts": 0,
+      "median_ms": 390.83825300008357,
+      "p95_ms": 390.83825300008357
+    },
+    "008_quarterly_comparison.sql": {
+      "successful_queries": 1,
+      "errors": 0,
+      "timeouts": 0,
+      "median_ms": 248.29939500000364,
+      "p95_ms": 248.29939500000364
+    },
+    "009_hourly_investigation.sql": {
+      "successful_queries": 1,
+      "errors": 0,
+      "timeouts": 0,
+      "median_ms": 5.975304000003234,
+      "p95_ms": 5.975304000003234
+    },
+    "010_monthly_data_quality.sql": {
+      "successful_queries": 1,
+      "errors": 0,
+      "timeouts": 0,
+      "median_ms": 212.35593899996275,
+      "p95_ms": 212.35593899996275
+    }
+  },
+  "requests": [
+    {
+      "user": 1,
+      "request": 1,
+      "report": "007_monthly_comparison.sql",
+      "response_ms": 390.83825300008357,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 2,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 248.29939500000364,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 3,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.975304000003234,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 4,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 212.35593899996275,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    }
+  ]
+}
