@@ -5,18 +5,29 @@ IU Project: Data Engineering (DLBDSEDE02)
 ## Purpose and usage
 
 This prototype simulates a municipal sensor network delivering hourly
-air-quality observations.
+air-quality observations from 12 stations.
 
-Environmental analysts can query daily PM2.5 averages by station and date.
-Each result includes received-record counts, valid-reading counts and
+Environmental analysts can:
+- Compare daily station averages and inspect excluded station-days.
+- Compare monthly PM2.5 levels across stations over a year.
+- Review quarterly patterns across three years.
+- Investigate hourly pollution and weather readings at selected stations.
+- Identify months and stations with missing PM2.5 readings.
+- Review monthly patterns across the ten-year synthetic test archive.
+
+Daily reports show received-record counts, valid-reading counts and
 coverage against 24 expected hourly measurements.
 
-By default, comparisons include only station-days with 24 valid PM2.5
-readings. Incomplete results remain available for investigation.
-Municipal planners could use reviewed comparisons to prioritise further
-environmental investigation.
+The example daily comparison includes only days with 24 valid PM2.5
+readings. Monthly and quarterly comparison queries average the reported
+daily averages from complete days and show excluded-day counts separately.
+Stations may have different included days, which limits direct comparisons.
 
-This completeness rule is a conservative prototype choice, not an official
+Municipal planners could use reviewed results to prioritise further
+environmental investigation. A user-facing dashboard is outside the scope
+of this prototype.
+
+The completeness rule is a conservative prototype choice, not an official
 air-quality reporting standard. Complete coverage does not establish
 sensor accuracy or eliminate sampling bias.
 
@@ -234,8 +245,30 @@ The reporting function matched the same results and correctly returned
 24 additional no_received_records rows when the requested period included
 one day before and one day after the dataset.
 
-Concurrent-user load, production-scale performance and execution on
-another machine remain untested.
+Further tests covered 1, 5, 10 and 20 simulated concurrent analysts using
+a mixed reporting workload, with five-second pauses between requests.
+
+A separate database was extended to a ten-year archive containing
+1,051,776 observations. Its 631,008 synthetic records preserved the
+original measurements and missing values under later timestamps.
+Checks found zero measurement mismatches, and source-based calculations
+matched all 1,440 rows in the ten-year monthly report.
+
+The archive-wide workload was tested with 20 users while Kafka delivered
+new observations. All 1,200 measured queries completed without errors or
+timeouts. The highest per-repetition p95 response time was 2.188 seconds,
+below the provisional five-second project target.
+
+All 720 newly streamed observations were subsequently verified against
+their source measurements and expected timestamps. Kafka lag reached zero.
+
+Detailed methods, results and the conditional projection for 100 users
+are documented in [WORKLOAD.md](WORKLOAD.md). Raw measurements and
+ingestion evidence are stored in [results](results/).
+
+Performance at 100 users, production deployment and execution on another
+machine remain untested. Synthetic data is used for engineering tests,
+not environmental conclusions.
 
 Run validation checks:
 
@@ -310,6 +343,42 @@ Both scripts raise an error if a comparison fails.
 The commands above use the default Compose project. If using a separate
 test project, add its project option to every command, for example:
 docker compose -p air-quality-github-test ...
+
+## Extended analyst queries
+
+These examples require the complete original dataset for the stated
+reporting periods. Run them from the project root.
+
+| SQL file | Analyst task |
+|---|---|
+| `007_monthly_comparison.sql` | Monthly comparisons across all stations in 2014 |
+| `008_quarterly_comparison.sql` | Quarterly comparisons during 2014–2016 |
+| `009_hourly_investigation.sql` | One week of hourly readings at three stations |
+| `010_monthly_data_quality.sql` | Monthly missing-data review during 2014–2016 |
+
+For example, run the monthly comparison:
+
+```bash
+docker compose exec -T postgres psql -U air_quality -d air_quality -P pager=off -v ON_ERROR_STOP=1 < sql/007_monthly_comparison.sql
+```
+
+Use the other filenames in the same command to run the remaining reports.
+
+Verify all four queries against calculations from the original CSV files:
+
+```bash
+docker compose run --no-deps --build --rm -v "$PWD/sql:/sql:ro" producer python check_analyst_queries.py
+```
+
+The additional `013_archive_monthly_comparison.sql` report covers
+March 2013–February 2023 and is intended for the separate synthetic
+scale-test database, not the original four-year database.
+
+When using the existing test project, add
+`-p air-quality-github-test` immediately after `docker compose`.
+
+For scale-archive setup, load-test commands and concurrent-ingestion
+verification, see [TESTING.md](TESTING.md).
 
 ## Stop the pipeline
 
