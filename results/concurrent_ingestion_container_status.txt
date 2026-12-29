@@ -1,0 +1,2 @@
+/air-quality-scale-producer Status=exited ExitCode=0 Started=2026-12-29T11:10:48.521849289Z Finished=2026-12-29T11:22:54.142532366Z
+/air-quality-scale-consumer Status=exited ExitCode=0 Started=2026-12-29T11:09:09.707100416Z Finished=2026-12-29T11:22:54.143200995Z

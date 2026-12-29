@@ -1,0 +1,3648 @@
+{
+  "started_utc": "2026-12-29T10:59:09.842098+00:00",
+  "settings": {
+    "users": 20,
+    "cycles": 5,
+    "repeats": 3,
+    "think_seconds": 5,
+    "label": "archive_wide"
+  },
+  "repeat": 1,
+  "observations": 1051776,
+  "database_version": "PostgreSQL 18.6 (Debian 18.6-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "psycopg_version": "3.2.10",
+  "measurement_seconds": 104.80842747899987,
+  "successful_queries_per_second": 3.8164869908018293,
+  "summary": {
+    "013_archive_monthly_comparison.sql": {
+      "successful_queries": 100,
+      "errors": 0,
+      "timeouts": 0,
+      "median_ms": 1076.405599500049,
+      "p95_ms": 1411.8250000001353
+    },
+    "008_quarterly_comparison.sql": {
+      "successful_queries": 100,
+      "errors": 0,
+      "timeouts": 0,
+      "median_ms": 313.3954139998423,
+      "p95_ms": 522.9132969998318
+    },
+    "009_hourly_investigation.sql": {
+      "successful_queries": 100,
+      "errors": 0,
+      "timeouts": 0,
+      "median_ms": 3.1956369998624723,
+      "p95_ms": 7.724072999735654
+    },
+    "010_monthly_data_quality.sql": {
+      "successful_queries": 100,
+      "errors": 0,
+      "timeouts": 0,
+      "median_ms": 272.662364000098,
+      "p95_ms": 515.058826999848
+    }
+  },
+  "requests": [
+    {
+      "user": 1,
+      "request": 1,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1568.8387019999936,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 2,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 350.09844600062934,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 3,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.0683650002174545,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 4,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 362.2622410002805,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 5,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1141.17418800015,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 6,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 251.37101800009987,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 7,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.315016000167816,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 8,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 320.6170800003747,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 9,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1193.7429899999188,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 10,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 270.2322429995547,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 11,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.090989999487647,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 12,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 378.4851640002671,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 13,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1074.337722000564,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 14,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 222.38393400039058,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 15,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.5120400005107513,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 16,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 248.92970899963984,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 17,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1064.0615490001437,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 18,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 221.55095099969913,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 19,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.2958949996100273,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 1,
+      "request": 20,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 239.90434700044716,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 1,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 801.0678820000976,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 2,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.317421000043396,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 3,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 346.0248909996153,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 4,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1327.809354999772,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 5,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 340.8361270003297,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 6,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.8994450003665406,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 7,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 435.94741600009,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 8,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1140.2902550007639,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 9,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 336.8612620006388,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 10,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.9200099997979123,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 11,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 348.0945840001368,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 12,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1129.6988629992484,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 13,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 327.9246599995531,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 14,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.241942000182462,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 15,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 320.92836599986185,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 16,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1104.8233029996481,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 17,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 332.77332299985574,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 18,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.5497560006188,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 19,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 258.4087860004729,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 2,
+      "request": 20,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1112.7388419999988,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 1,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 14.544468000167399,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 2,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 258.16996100002143,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 3,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1218.1969829998707,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 4,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 407.9571800002668,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 5,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 4.881166000814119,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 6,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 243.87976699927094,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 7,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1262.5623569992968,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 8,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 446.18242100023053,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 9,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.623448999358516,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 10,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 340.8863790000396,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 11,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1411.8250000001353,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 12,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 404.2776939995747,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 13,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.986394000094151,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 14,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 274.01822800038644,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 15,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1056.3968110000133,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 16,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 370.016277999639,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 17,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.1579249996648286,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 18,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 251.84292999983882,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 19,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 970.059966000008,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 3,
+      "request": 20,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 344.99935199983156,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 1,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 828.8793339997937,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 2,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1091.2592189997667,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 3,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 245.84547100039345,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 4,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 4.073334000167961,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 5,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 245.32679100047972,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 6,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 896.9781469995723,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 7,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 256.7974759995195,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 8,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 7.628907000253093,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 9,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 225.16411900051025,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 10,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1076.319015000081,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 11,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 468.4770750000098,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 12,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.078947000176413,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 13,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 216.6597430004913,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 14,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1019.7416580003846,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 15,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 377.0948950004822,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 16,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.9399990000674734,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 17,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 204.517696000039,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 18,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 920.4263350002293,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 19,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 284.0330500002892,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 4,
+      "request": 20,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 4.349183999693196,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 1,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1621.5866789998472,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 2,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 353.7263950001943,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 3,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 4.3235530001766165,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 4,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 346.52723599992896,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 5,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1124.4065119999505,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 6,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 253.30188699990686,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 7,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 8.554451999771118,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 8,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 409.2526579997866,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 9,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1220.177087000593,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 10,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 282.5252239999827,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 11,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.3221470002899878,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 12,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 497.22704099986004,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 13,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1053.0323519997182,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 14,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 219.55260599952453,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 15,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.1827629998369957,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 16,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 334.6569380000801,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 17,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1077.9642130000866,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 18,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 233.59476099994936,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 19,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.166652000596514,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 5,
+      "request": 20,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 326.8967280000652,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 1,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 581.7773749995467,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 2,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.1329960000002757,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 3,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 386.39083500038396,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 4,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1126.8497159999242,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 5,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 227.21893899961287,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 6,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.4604090003776946,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 7,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 274.64517099997465,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 8,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 981.8530659995304,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 9,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 229.24849800074298,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 10,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.263669999796548,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 11,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 223.71501400084526,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 12,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 806.8406219999815,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 13,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 206.30195600006118,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 14,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.050102999419323,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 15,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 203.34370700038562,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 16,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 790.1864539999224,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 17,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 218.07033700042666,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 18,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.684556000232988,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 19,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 218.2818680003038,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 6,
+      "request": 20,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 860.5632060007338,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 1,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 8.373534000384097,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 2,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 259.3396100000973,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 3,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1215.9390159995382,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 4,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 513.5599449995425,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 5,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.197414000875142,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 6,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 248.317636000138,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 7,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1201.7491010001322,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 8,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 522.9132969998318,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 9,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.2378600006049965,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 10,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 317.23400200007745,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 11,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1389.4952000000558,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 12,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 468.286125999839,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 13,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.3662880005067564,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 14,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 256.3527169995723,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 15,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1050.8233160007876,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 16,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 392.6225249997515,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 17,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.334811000058835,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 18,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 230.01572800058057,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 19,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 971.6789630001585,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 7,
+      "request": 20,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 362.7521959997466,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 1,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 775.8797780006716,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 2,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1056.8219199994928,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 3,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 285.3112550001242,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 4,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 7.724072999735654,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 5,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 217.82532799988985,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 6,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 899.6089739994204,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 7,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 288.1414989997211,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 8,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 6.194770000547578,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 9,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 216.81769099996018,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 10,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1067.2639459999118,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 11,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 410.909623000407,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 12,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.2027699999161996,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 13,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 209.11408500069228,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 14,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1039.291492999837,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 15,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 414.73138099991047,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 16,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 4.71527799982141,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 17,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 211.5953709999303,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 18,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 930.4524339995623,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 19,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 284.8120970002128,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 8,
+      "request": 20,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.237448000116274,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 1,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1619.7205550006402,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 2,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 352.5858650000373,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 3,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.631059999359422,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 4,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 394.97470100013743,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 5,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1112.6750359999278,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 6,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 245.42810300044948,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 7,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.17727999977069,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 8,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 329.66328200018324,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 9,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1192.5187159995403,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 10,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 295.50061600002664,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 11,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.0982000007497845,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 12,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 516.8071210000562,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 13,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1070.202720999987,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 14,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 219.1132979996837,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 15,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.16284500038455,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 16,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 349.5535540005221,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 17,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1074.4832229993335,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 18,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 235.33680899981846,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 19,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.2744500001863344,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 9,
+      "request": 20,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 335.36675899995316,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 1,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 885.106894999808,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 2,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.202458999818191,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 3,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 399.1290359999766,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 4,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1300.2196679999543,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 5,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 340.8302090001598,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 6,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.7903909995075082,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 7,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 441.63038399983634,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 8,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1099.9810200000866,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 9,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 330.3139999998166,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 10,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.2328220002236776,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 11,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 507.0766740000181,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 12,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1079.4147090000479,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 13,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 319.892100999823,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 14,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 6.060386000172002,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 15,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 310.2035229994726,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 16,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1061.820975000046,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 17,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 339.1978959998596,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 18,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.434034000245447,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 19,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 254.1758209999898,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 10,
+      "request": 20,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1109.0319559998534,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 1,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 9.793215000172495,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 2,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 253.12104699969495,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 3,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1208.2226189995708,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 4,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 393.617204000293,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 5,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.615626999817323,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 6,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 252.96428299952822,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 7,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1158.2276740000452,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 8,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 331.84397500008345,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 9,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.0087269997238764,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 10,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 251.30538399935176,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 11,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1262.9924980001306,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 12,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 258.27766499969584,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 13,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.15697300084139,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 14,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 251.76090800050588,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 15,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 889.5825180006796,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 16,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 207.93744700040406,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 17,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.3303890002353,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 18,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 268.6711810001725,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 19,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 806.2792270002319,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 11,
+      "request": 20,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 208.1562599996687,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 1,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 880.280383000354,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 2,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1074.219008,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 3,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 225.34811300010915,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 4,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 6.904206999934104,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 5,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 245.65318200075126,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 6,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 895.5316219999077,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 7,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 249.63200199999847,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 8,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.8379420002456754,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 9,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 223.2171539999399,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 10,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1061.299672000132,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 11,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 467.91918899998564,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 12,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.047807999791985,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 13,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 215.26728599928902,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 14,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1028.6627519999456,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 15,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 350.7416069996907,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 16,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.7729260000342038,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 17,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 202.03565800056822,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 18,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 923.9258879997578,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 19,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 280.27712399943994,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 12,
+      "request": 20,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.738104000854946,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 1,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1622.5189729993872,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 2,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 353.8905089999389,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 3,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.8070440004958073,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 4,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 385.7649110004786,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 5,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1127.7260730003036,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 6,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 243.15404099979787,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 7,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 6.443388000661798,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 8,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 373.13440600064496,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 9,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1227.5947160005671,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 10,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 279.95486700001493,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 11,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.6475509994270396,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 12,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 389.33747400005814,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 13,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1072.8456449996884,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 14,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 213.67673900022055,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 15,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.266011000756407,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 16,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 343.058796999685,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 17,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1062.5478530000692,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 18,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 232.33975200037094,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 19,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.2470659996542963,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 13,
+      "request": 20,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 319.0815420002764,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 1,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 642.8675549996115,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 2,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.031334999628598,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 3,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 377.77851600003487,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 4,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1210.9013089993823,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 5,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 293.34328699951584,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 6,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.5772300007010926,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 7,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 276.2164589994427,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 8,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1098.4333329997753,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 9,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 239.15346000012505,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 10,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.222729999833973,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 11,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 350.37617499983753,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 12,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 848.034211000595,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 13,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 231.86513299970102,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 14,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.4928360000776593,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 15,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 212.07991400024184,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 16,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 810.9923629999685,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 17,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 220.6209050000325,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 18,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.57009800063679,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 19,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 211.68506800040632,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 14,
+      "request": 20,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 781.920342000376,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 1,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.364126999666041,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 2,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 266.3120440001876,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 3,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1206.983048999973,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 4,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 365.79257900029916,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 5,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.39549000000261,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 6,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 248.27198699949804,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 7,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1169.2502969999623,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 8,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 342.5467449997086,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 9,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 7.033116999991762,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 10,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 244.28676400020777,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 11,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1322.762242000863,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 12,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 259.21142599963787,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 13,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.4725069997657556,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 14,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 271.3064999998096,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 15,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 941.9744289998562,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 16,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 257.14618999973027,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 17,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.188503999808745,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 18,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 234.36880700046459,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 19,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 810.5321650000405,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 15,
+      "request": 20,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 212.07351500015648,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 1,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 479.2639399993277,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 2,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 940.3279369998927,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 3,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 223.24697800013382,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 4,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 4.0012010003920295,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 5,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 235.84650799966766,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 6,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 956.1816589994123,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 7,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 349.05141000035655,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 8,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.315503000318131,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 9,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 205.60672600004182,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 10,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1075.1000630007184,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 11,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 336.5175310000268,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 12,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 4.947398000695102,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 13,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 208.79703599985078,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 14,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 924.780649999775,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 15,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 243.24207500012562,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 16,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.4475890004396206,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 17,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 208.56880199971783,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 18,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 917.3419669996292,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 19,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 221.53234099914698,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 16,
+      "request": 20,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.3268149998330045,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 1,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1592.61909199995,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 2,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 349.97336300057214,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 3,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.1078910005817306,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 4,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 445.4589750002924,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 5,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1127.3136999998314,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 6,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 253.74002300031862,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 7,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 4.15636099933181,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 8,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 384.8523220003699,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 9,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1225.706043000173,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 10,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 272.9550559997733,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 11,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 6.1055729993313435,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 12,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 515.058826999848,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 13,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1048.1043030004003,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 14,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 215.8720159995937,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 15,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.6239580001856666,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 16,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 396.74605399977736,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 17,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1041.0574990000896,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 18,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 228.56726800000615,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 19,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.462103000354546,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 17,
+      "request": 20,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 318.84964999972,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 1,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 810.961240999859,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 2,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.4954430000434513,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 3,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 421.14814300020953,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 4,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1329.5833790007237,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 5,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 348.3382619997428,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 6,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.9159900004742667,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 7,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 326.87661799991474,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 8,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1196.20569899962,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 9,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 340.852618000099,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 10,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.1793230007460807,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 11,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 356.93668499970954,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 12,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1123.0305409999346,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 13,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 327.96533900000213,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 14,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 3.343336000398267,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 15,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 348.15929000069445,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 16,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1122.2605269995256,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 17,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 328.2568689992331,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 18,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 5.678828999407415,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 19,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 258.0925610000122,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 18,
+      "request": 20,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1076.492184000017,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 1,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 11.652049000076659,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 2,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 254.87661199986178,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 3,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1211.117933999958,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 4,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 405.08161900015693,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 5,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.6862300001084805,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 6,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 248.1744209999306,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 7,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1173.6119790002704,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 8,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 436.0502119998273,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 9,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.9277660005391226,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 10,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 323.549293000724,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 11,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1386.4048280001953,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 12,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 461.94299300077546,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 13,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.411298999504652,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 14,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 297.67947899927094,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 15,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1049.6343439999691,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 16,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 320.2364349999698,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 17,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.1212149995335494,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 18,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 251.03524799942534,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 19,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 967.1633319994726,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 19,
+      "request": 20,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 300.86942900015856,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 1,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 694.23764900057,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 2,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 959.9554529995658,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 3,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 271.64752399949066,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 4,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.928540000539215,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 5,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 208.85998100038705,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 6,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 906.9909119998556,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 7,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 410.20924399981595,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 8,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 6.726632000209065,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 9,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 214.20986900011485,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 10,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1087.010829999599,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 11,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 372.52735499987466,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 12,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.332013999875926,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 13,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 201.58986299975368,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 14,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 1030.1262249995489,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 15,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 306.89872699986154,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 16,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 2.0981140005460475,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 17,
+      "report": "010_monthly_data_quality.sql",
+      "response_ms": 193.2138069996654,
+      "status": "ok",
+      "row_count": 432,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 18,
+      "report": "013_archive_monthly_comparison.sql",
+      "response_ms": 940.9461630002625,
+      "status": "ok",
+      "row_count": 1440,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 19,
+      "report": "008_quarterly_comparison.sql",
+      "response_ms": 226.5329900001234,
+      "status": "ok",
+      "row_count": 144,
+      "error": null
+    },
+    {
+      "user": 20,
+      "request": 20,
+      "report": "009_hourly_investigation.sql",
+      "response_ms": 1.9446169999355334,
+      "status": "ok",
+      "row_count": 504,
+      "error": null
+    }
+  ]
+}

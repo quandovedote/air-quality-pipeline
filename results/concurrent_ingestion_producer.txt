@@ -1,0 +1,19 @@
+2026-12-29 11:10:50,576 INFO Synthetic replay: start=2023-03-01T00:00:00 limit=720 interval=1.0 dry_run=False
+2026-12-29 11:10:50,592 INFO Source ready: 12 station files
+%4|1798542650.649|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:9092/1: Broker: Coordinator load in progress: retrying
+2026-12-29 11:10:51,181 INFO Delivered 1: station=Aotizhongxin observed_at=2023-03-01T00:00:00 PM2.5=4
+2026-12-29 11:10:52,183 INFO Delivered 2: station=Changping observed_at=2023-03-01T00:00:00 PM2.5=3
+2026-12-29 11:10:53,189 INFO Delivered 3: station=Dingling observed_at=2023-03-01T00:00:00 PM2.5=4
+2026-12-29 11:11:50,434 INFO Delivered 60: station=Wanshouxigong observed_at=2023-03-01T04:00:00 PM2.5=8
+2026-12-29 11:12:51,045 INFO Delivered 120: station=Wanshouxigong observed_at=2023-03-01T09:00:00 PM2.5=3
+2026-12-29 11:13:51,378 INFO Delivered 180: station=Wanshouxigong observed_at=2023-03-01T14:00:00 PM2.5=3
+2026-12-29 11:14:51,590 INFO Delivered 240: station=Wanshouxigong observed_at=2023-03-01T19:00:00 PM2.5=10
+2026-12-29 11:15:51,802 INFO Delivered 300: station=Wanshouxigong observed_at=2023-03-02T00:00:00 PM2.5=5
+2026-12-29 11:16:52,019 INFO Delivered 360: station=Wanshouxigong observed_at=2023-03-02T05:00:00 PM2.5=8
+2026-12-29 11:17:52,370 INFO Delivered 420: station=Wanshouxigong observed_at=2023-03-02T10:00:00 PM2.5=5
+2026-12-29 11:18:52,709 INFO Delivered 480: station=Wanshouxigong observed_at=2023-03-02T15:00:00 PM2.5=34
+2026-12-29 11:19:52,930 INFO Delivered 540: station=Wanshouxigong observed_at=2023-03-02T20:00:00 PM2.5=72
+2026-12-29 11:20:53,149 INFO Delivered 600: station=Wanshouxigong observed_at=2023-03-03T01:00:00 PM2.5=77
+2026-12-29 11:21:53,400 INFO Delivered 660: station=Wanshouxigong observed_at=2023-03-03T06:00:00 PM2.5=87
+2026-12-29 11:22:53,680 INFO Delivered 720: station=Wanshouxigong observed_at=2023-03-03T11:00:00 PM2.5=93
+2026-12-29 11:22:53,724 INFO Kafka replay finished: 720 observations

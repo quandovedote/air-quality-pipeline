@@ -171,7 +171,9 @@ def main():
 
     consumer = Consumer({
         "bootstrap.servers": "kafka:9092",
-        "group.id": "air-quality-storage",
+        # Use a separate group for isolated tests when configured.
+        # Normal runs keep the original consumer group.
+        "group.id": os.getenv("KAFKA_GROUP_ID", "air-quality-storage"),
         # Start at the oldest available message if there is no usable saved offset.
         "auto.offset.reset": "earliest",
         # Manage offsets explicitly so progress is saved after database handling.
@@ -179,7 +181,10 @@ def main():
         "enable.auto.offset.store": False,
     })
 
-    consumer.subscribe(["air-quality-observations"])
+    # Allow isolated tests to read a separate topic.
+    # Normal runs keep the original observation topic.
+    topic = os.getenv("KAFKA_TOPIC", "air-quality-observations")
+    consumer.subscribe([topic])
     logging.info("Consumer started; waiting for observations")
     processed = 0
 
