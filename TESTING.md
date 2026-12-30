@@ -246,6 +246,39 @@ of database-write overhead.
 The 100-user demand estimate in WORKLOAD.md is a conditional projection,
 not a demonstrated throughput capacity or response-time guarantee.
 
+## Repeat the extended response-time measurements
+
+This optional procedure requires the completed scale database
+containing 1,052,496 observations after the concurrent-ingestion
+experiment.
+
+Stop the streaming services and start PostgreSQL:
+
+```bash
+docker compose -p air-quality-github-test stop producer consumer kafka
+docker compose -p air-quality-github-test up -d --wait postgres
+```
+
+Refresh PostgreSQL statistics:
+
+```bash
+docker compose -p air-quality-github-test exec -T postgres psql -U air_quality -d air_quality_scale -v ON_ERROR_STOP=1 -c "ANALYZE observations; ANALYZE stations;"
+```
+
+Run the four concurrency levels sequentially:
+
+```bash
+for users in 1 5 10 20; do
+  docker compose -p air-quality-github-test run --no-deps --build --rm -e PGDATABASE=air_quality_scale -v "$PWD/sql:/sql:ro" -v "$PWD/results:/results" producer python test_archive_load.py --users "$users" --cycles 5 --repeats 3 --label response_projection_repeat
+done
+```
+
+The different label keeps additional measurements separate from
+the original response-projection evidence.
+
+Response times may vary depending on hardware, available resources
+and database cache conditions.
+
 ## Reproduce the response-time projection
 
 The extended response-time tests were performed using 1, 5,
