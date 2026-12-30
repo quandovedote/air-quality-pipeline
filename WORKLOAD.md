@@ -181,3 +181,52 @@ For a future 100-user application, connection pooling could limit
 database sessions while serving more application users. The current
 100-connection setting must also accommodate ingestion and administration;
 it should not be treated as capacity for 100 dedicated analyst sessions.
+
+## Extended response-time projection for 100 users
+
+Following additional tutor feedback, the archive-wide workload
+was tested with 1, 5, 10 and 20 concurrent users without active
+Kafka ingestion.
+
+The database contained 1,052,496 observations. Each user count
+was tested three times, using the same four reports, five
+measured cycles and five-second pauses between requests.
+
+All 2,160 measured queries completed without errors or timeouts.
+
+| Users | Successful queries | Mean response time |
+|---|---:|---:|
+| 1 | 60 | 0.3540 s |
+| 5 | 300 | 0.3382 s |
+| 10 | 600 | 0.3806 s |
+| 20 | 1,200 | 0.4407 s |
+
+A simple linear regression was fitted to the four measured
+workload means:
+
+R(u) = 0.331869 + 0.005167 × u
+
+Here, u represents the number of concurrent users and R(u)
+represents the estimated mean response time in seconds.
+
+The model produces an estimated mean response time of
+approximately 0.849 seconds at 100 users, with R² = 0.884.
+
+![Response-time projection](results/response_projection.png)
+
+The solid line represents the fitted trend within the measured
+range. The dashed line represents extrapolation beyond 20 users.
+
+The estimate is based on four measured concurrency levels and
+assumes that the observed relationship continues beyond the
+tested range. Resource contention, connection limits and
+nonlinear performance degradation could invalidate this assumption.
+
+This projection applies to the read-only workload. It does not
+predict performance during concurrent Kafka ingestion, establish
+maximum database capacity or demonstrate that the five-second
+p95 target would be met at 100 users.
+
+The analysis is reproducible using
+app/analyze_response_projection.py and the 12 JSON result files
+with the response_projection label.

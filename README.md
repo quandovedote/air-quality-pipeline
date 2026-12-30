@@ -204,6 +204,16 @@ Database credentials in Compose are local prototype credentials.
   verified using a rolled-back transaction.
 - Kafka topic end offset and committed consumer offset preserved across
   broker container recreation with its named volume retained.
+- Additional read-only tests with 1, 5, 10 and 20 concurrent
+  users against the completed ten-year archive. All 2,160
+  measured queries completed without errors or timeouts.
+- Linear extrapolation estimated a mean response time of
+  approximately 0.849 seconds at 100 users (R² = 0.884).
+  This is an exploratory estimate, not verified performance.
+
+The response-time graph and methodology are documented in
+[WORKLOAD.md](WORKLOAD.md). Instructions for reproducing the
+analysis are provided in [TESTING.md](TESTING.md).
 
 On 11 November 2026, Kafka failed to start because its
 replication-offset-checkpoint file contained invalid data. Kafka storage

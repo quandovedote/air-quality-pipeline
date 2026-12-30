@@ -243,5 +243,50 @@ machine. Baselines without Kafka and the concurrent-ingestion run also
 differ in running services, so their difference is not a pure measurement
 of database-write overhead.
 
-The 100-user figure in WORKLOAD.md is a conditional demand projection,
+The 100-user demand estimate in WORKLOAD.md is a conditional projection,
 not a demonstrated throughput capacity or response-time guarantee.
+
+## Reproduce the response-time projection
+
+The extended response-time tests were performed using 1, 5,
+10 and 20 concurrent users against the completed scale database
+containing 1,052,496 observations, without active Kafka ingestion.
+
+The 12 recorded JSON files contain 2,160 measured requests and
+are available in the results directory.
+
+To reproduce the analysis and graph from the recorded results,
+create a separate Python environment with Matplotlib:
+
+```bash
+python3 -m venv /tmp/air-quality-projection-venv
+/tmp/air-quality-projection-venv/bin/python -m pip install matplotlib==3.10.8
+```
+
+Run the analysis from the repository root:
+
+```bash
+/tmp/air-quality-projection-venv/bin/python app/analyze_response_projection.py
+```
+
+Expected output:
+
+- 1 user: 0.3540 seconds
+- 5 users: 0.3382 seconds
+- 10 users: 0.3806 seconds
+- 20 users: 0.4407 seconds
+- 100 users: 0.8486 seconds (projected)
+- R-squared: 0.884
+
+The script generates results/response_projection.png.
+
+Docker and PostgreSQL are not required to reproduce this graph.
+The script analyses existing JSON measurements and does not
+modify the database.
+
+The extrapolation is an exploratory estimate, not a measured
+result or a performance guarantee at 100 users.
+
+The script expects exactly three recorded result files per user
+count. Additional test runs should be kept separate from this
+recorded result set.
